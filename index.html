@@ -14,45 +14,25 @@
 <a class="skip" href="#main">본문 바로가기</a>
 
 <header class="head" id="head">
-  <div class="announce">
-    <p>용산 아이피아 지하 1층 · 방문 전 재고 확인</p>
-    <button class="announce__close" type="button" aria-label="공지 닫기" data-close-announce>
-      <svg width="9" height="9" viewBox="0 0 9 9" aria-hidden="true"><path d="M1 1l7 7M8 1L1 8" stroke="currentColor" stroke-width="1"/></svg>
+  <a class="brand" href="#" aria-label="BITM 홈">
+    <span class="brand__word">BITM</span><span class="brand__sub">용산</span>
+  </a>
+
+  <nav class="menu" aria-label="주 메뉴">
+    <a href="#products">모니터</a>
+    <a href="#products">TV</a>
+    <a href="#products">PC용품</a>
+    <a href="#products">주변기기</a>
+    <a href="#store">매장</a>
+    <a href="#support">고객지원</a>
+  </nav>
+
+  <div class="utils">
+    <span class="clock" aria-hidden="true"><b id="clockAmpm">AM</b> <span id="clockTime">00:00</span> KST</span>
+    <a class="nav-cta" href="#store"><span>매장 안내</span><span aria-hidden="true">↗</span></a>
+    <button class="util util--menu" type="button" aria-label="메뉴 열기" aria-expanded="false" data-menu-open>
+      <svg width="20" height="12" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 1h20M0 11h20" stroke="currentColor" stroke-width="1.4"/></svg>
     </button>
-  </div>
-
-  <div class="nav">
-    <a class="brand" href="#" aria-label="BITM 홈">
-      <span class="brand__word">BITM</span>
-      <span class="brand__dot" aria-hidden="true"></span>
-      <span class="brand__sub">용산</span>
-    </a>
-
-    <nav class="menu" aria-label="주 메뉴">
-      <a href="#products">모니터</a>
-      <a href="#products">TV</a>
-      <a href="#products">PC용품</a>
-      <a href="#products">주변기기</a>
-      <a href="#store">매장</a>
-      <a href="#journal">고객지원</a>
-    </nav>
-
-    <div class="utils">
-      <a class="nav-cta" href="#store">
-        <span>매장 안내</span>
-        <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.4 9.6 9.2 2.8M4 2.8h5.2V8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <button class="util util--search" type="button" aria-label="검색">
-        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.2" stroke="currentColor" stroke-width="1.2"/><path d="M11 11l3.4 3.4" stroke="currentColor" stroke-width="1.2"/></svg>
-      </button>
-      <a class="util util--text" href="#">로그인</a>
-      <a class="util util--bag" href="#" aria-label="장바구니">
-        <svg width="15" height="16" viewBox="0 0 16 17" fill="none" aria-hidden="true"><path d="M2.5 5.5h11l-.8 9.2a1 1 0 0 1-1 .8H4.3a1 1 0 0 1-1-.8L2.5 5.5Z" stroke="currentColor" stroke-width="1.2"/><path d="M5.6 7V4.2a2.4 2.4 0 0 1 4.8 0V7" stroke="currentColor" stroke-width="1.2"/></svg>
-      </a>
-      <button class="util util--menu" type="button" aria-label="메뉴 열기" aria-expanded="false" data-menu-open>
-        <svg width="18" height="10" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 1h18M0 9h18" stroke="currentColor" stroke-width="1.2"/></svg>
-      </button>
-    </div>
   </div>
 </header>
 
@@ -60,7 +40,7 @@
   <div class="mobile-menu__top">
     <span class="brand__word">BITM</span>
     <button type="button" aria-label="메뉴 닫기" data-menu-close>
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1l14 14M15 1L1 15" stroke="currentColor" stroke-width="1.2"/></svg>
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1l14 14M15 1L1 15" stroke="currentColor" stroke-width="1.4"/></svg>
     </button>
   </div>
   <nav aria-label="모바일 메뉴">
@@ -69,7 +49,7 @@
     <a href="#products">PC용품</a>
     <a href="#products">주변기기</a>
     <a href="#store">매장</a>
-    <a href="#journal">고객지원</a>
+    <a href="#support">고객지원</a>
   </nav>
   <div class="mobile-menu__foot">
     <a href="tel:0232721478">02-3272-1478</a>
@@ -79,195 +59,126 @@
 
 <main id="main">
 
-  <section class="hero" aria-label="추천 제품" data-hero>
-    <div class="hero__slides">
+  <!-- HERO -->
+  <section class="hero" aria-label="BITM 소개">
+    <p class="hero__side hero__side--left">서울 용산 아이피아<br>지하 1층 72–77</p>
+    <p class="hero__side hero__side--right">모니터와 책상의 도구<br>직접 보고 고르는 곳</p>
 
-      <figure class="hero__slide is-active" data-slide-bg="graphite">
-        <div class="hero__stage hero__stage--wide">
-          <img src="assets/img/prod-u49.webp" alt="Newsync U49DQ5K 49형 커브드 모니터" width="587" height="474" fetchpriority="high">
-        </div>
-        <figcaption class="hero__caption">
-          <p class="eyebrow">NEWSYNC U49DQ5K</p>
-          <h1><span class="hero__title--line">한 화면에,</span> 작업과 게임을<br>나란히.</h1>
-          <p class="hero__meta">49형 · DQHD 5120×1440 · 240Hz · 1500R</p>
-          <a class="link-underline" href="#products">제품 보기</a>
-        </figcaption>
+    <h1 class="display hero__title">
+      <span>직접 보고</span>
+      <span><em class="rotator" id="rotator">켜보고</em></span>
+      <span>고릅니다</span>
+    </h1>
+
+    <div class="film" aria-label="추천 제품 필름스트립">
+      <div class="film__track">
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-u49.webp" alt="Newsync U49DQ5K 49형 커브드 모니터" width="587" height="474" fetchpriority="high"></span><span class="film__chip">Newsync U49DQ5K</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-p27u.webp" alt="Newsync P27U 27형 4K 모니터" width="591" height="556"></span><span class="film__chip">Newsync P27U</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-g3228.webp" alt="Newsync 3228F 32형 280Hz 게이밍 모니터" width="562" height="531"></span><span class="film__chip">3228F · 280Hz</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-b220.webp" alt="Newsync B220F 22형 모니터" width="504" height="531"></span><span class="film__chip">Newsync B220F</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-g3224.webp" alt="Newsync 3224F 32형 240Hz 모니터" width="548" height="466"></span><span class="film__chip">3224F · 240Hz</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-u270.webp" alt="Newsync U270Q120 27형 QHD 모니터" width="529" height="555"></span><span class="film__chip">U270Q120</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/prod-x27q.webp" alt="Newsync X27Q120 27형 QHD 모니터" width="886" height="974"></span><span class="film__chip">X27Q120</span></a>
+        <a class="film__item" href="#products"><span class="film__media"><img src="assets/img/plate-kb.webp" alt="Newsync BITK-WT10 키보드 마우스 세트" width="1000" height="582"></span><span class="film__chip">BITK-WT10 세트</span></a>
+        <!-- duplicate set for seamless loop -->
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-u49.webp" alt="" width="587" height="474"></span><span class="film__chip">Newsync U49DQ5K</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-p27u.webp" alt="" width="591" height="556"></span><span class="film__chip">Newsync P27U</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-g3228.webp" alt="" width="562" height="531"></span><span class="film__chip">3228F · 280Hz</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-b220.webp" alt="" width="504" height="531"></span><span class="film__chip">Newsync B220F</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-g3224.webp" alt="" width="548" height="466"></span><span class="film__chip">3224F · 240Hz</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-u270.webp" alt="" width="529" height="555"></span><span class="film__chip">U270Q120</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/prod-x27q.webp" alt="" width="886" height="974"></span><span class="film__chip">X27Q120</span></a>
+        <a class="film__item" href="#products" aria-hidden="true" tabindex="-1"><span class="film__media"><img src="assets/img/plate-kb.webp" alt="" width="1000" height="582"></span><span class="film__chip">BITK-WT10 세트</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>NEWSYNC · 49형 커브드 · 4K UHD · 280Hz · QHD 120Hz · 용산 매장 · A/S 1년 ·&nbsp;</span>
+      <span>NEWSYNC · 49형 커브드 · 4K UHD · 280Hz · QHD 120Hz · 용산 매장 · A/S 1년 ·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- FEATURED -->
+  <section class="featured" id="about">
+    <p class="eyebrow reveal">A DESK FOR BUILDING TOGETHER</p>
+    <h2 class="display display--mid reveal">책상을 위한 곳</h2>
+
+    <div class="featured__row reveal">
+      <div class="blocks" aria-hidden="true"><i></i><i></i></div>
+      <figure class="featured__media">
+        <img src="assets/img/prod-u49.webp" alt="Newsync U49DQ5K 49형 커브드 모니터" width="587" height="474">
+        <figcaption class="chip-label">Newsync U49DQ5K · 849,000원</figcaption>
       </figure>
-
-      <figure class="hero__slide" data-slide-bg="olive">
-        <div class="hero__stage hero__stage--mid">
-          <img src="assets/img/prod-p27u.webp" alt="Newsync P27U 27형 4K 모니터 두 대" width="591" height="556">
-        </div>
-        <figcaption class="hero__caption">
-          <p class="eyebrow">NEWSYNC P27U</p>
-          <p class="hero__title">4K로 보고, 높이를<br>책상에 맞춥니다.</p>
-          <p class="hero__meta">27형 · 4K UHD · IPS · 멀티스탠드</p>
-          <a class="link-underline" href="#products">제품 보기</a>
-        </figcaption>
-      </figure>
-
-      <figure class="hero__slide" data-slide-bg="slate">
-        <div class="hero__plate">
-          <img src="assets/img/plate-kb.webp" alt="Newsync BITK-WT10 키보드 마우스 세트" width="1000" height="582">
-        </div>
-        <figcaption class="hero__caption">
-          <p class="eyebrow">NEWSYNC BITK-WT10</p>
-          <p class="hero__title">처음 꾸미는 책상에,<br>한 세트로.</p>
-          <p class="hero__meta">키보드 + 마우스 · 유선 · 18,400원</p>
-          <a class="link-underline" href="#products">제품 보기</a>
-        </figcaption>
-      </figure>
-
+      <div class="blocks" aria-hidden="true"><i></i><i></i></div>
     </div>
 
-    <div class="hero__ui">
-      <span class="hero__count"><b data-hero-index>01</b> <span>/ 03</span></span>
-      <div class="hero__marks" role="group" aria-label="추천 제품 선택">
-        <button class="hero__mark is-active" type="button" aria-current="true" aria-label="1번째 추천 제품" data-hero-go="0"><span></span></button>
-        <button class="hero__mark" type="button" aria-label="2번째 추천 제품" data-hero-go="1"><span></span></button>
-        <button class="hero__mark" type="button" aria-label="3번째 추천 제품" data-hero-go="2"><span></span></button>
-      </div>
-    </div>
-
-    <span class="hero__scroll" aria-hidden="true">SCROLL</span>
-  </section>
-
-  <section class="statement" id="statement">
-    <p class="eyebrow reveal">DESIGN FOR WORK</p>
-    <div class="statement__grid">
-      <h2 class="statement__lead reveal" style="--d:.1s">책상 위에, <span>가장 맞는 것</span></h2>
-      <div class="statement__side reveal" style="--d:.08s">
-        <p>같은 27형 4K 모니터라도 패널 종류, 리프레시 레이트, 단자 구성에 따라 책상 위의 경험은 완전히 달라집니다. 비트엠은 직접 보고 만져보고, 나의 작업에 really 맞는 제품을 선택할 수 있게 용산 매장에 준비합니다.</p>
-        <a class="link-circle" href="#products">
-          <span>제품 보기</span>
-          <span class="link-circle__dot" aria-hidden="true">
-            <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M1.5 6h9M6.6 2.1 10.5 6l-3.9 3.9" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
-      </div>
+    <div class="featured__cols">
+      <p class="reveal">같은 27형 4K라도 패널과 스탠드, 단자 구성에 따라 책상 위의 경험이 달라집니다. 비트엠은 용산 매장에서 화면을 켜 두고 비교할 수 있게 준비합니다.</p>
+      <p class="reveal" style="--d:.08s">작업이 먼저라면 4K 멀티스탠드, 게임이 먼저라면 240Hz 커브드. 두 가지 기준으로 고르면 책상이 단순해집니다.</p>
     </div>
   </section>
 
-  <section class="duo" id="duo">
-    <div class="section-head reveal">
-      <div>
-        <p class="eyebrow">TWO WAYS TO SET THE DESK</p>
-        <h2>책상 위, 두 가지 기준</h2>
-      </div>
-      <a class="link-underline small" href="#products">전체 보기</a>
-    </div>
-
-    <div class="duo__grid">
-      <a class="duo__item reveal" href="#products" style="--d:.05s">
-        <div class="duo__media duo__media--sand">
-          <img src="assets/img/prod-g3228.webp" alt="Newsync 3228F 32형 280Hz 화이트 모니터" width="562" height="531">
-        </div>
-        <div class="duo__info">
-          <p class="eyebrow">GAME FIRST</p>
-          <h3>게임이 먼저라면</h3>
-          <p class="duo__spec">32형 · FHD · 280Hz · 화이트</p>
-          <p class="price">309,000<span>원</span></p>
-        </div>
-      </a>
-
-      <a class="duo__item reveal" href="#products" style="--d:.12s">
-        <div class="duo__media duo__media--sage">
-          <img src="assets/img/prod-p27u.webp" alt="Newsync P27U 27형 4K 멀티스탠드 모니터" width="591" height="556">
-        </div>
-        <div class="duo__info">
-          <p class="eyebrow">WORK FIRST</p>
-          <h3>작업이 먼저라면</h3>
-          <p class="duo__spec">27형 · 4K UHD · IPS · 멀티스탠드</p>
-          <p class="price">209,000<span>원</span></p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section class="statement" id="about">
-    <p class="eyebrow reveal">WHY BITM</p>
-    <div class="statement__grid">
-      <h2 class="statement__lead reveal">스펙표에 없는 것을<br>매장에서 확인합니다.</h2>
-      <div class="statement__side reveal" style="--d:.08s">
-        <p>같은 27형 4K라도 패널과 스탠드, 단자 구성에 따라 책상에서의 경험이 달라집니다. 비트엠은 용산 매장에서 화면을 켜 두고, 사양과 실물을 나란히 비교할 수 있게 준비합니다.</p>
-        <a class="link-circle" href="#store">
-          <span>매장 안내</span>
-          <span class="link-circle__dot" aria-hidden="true">
-            <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M1.5 6h9M6.6 2.1 10.5 6l-3.9 3.9" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
-      </div>
-    </div>
-  </section>
-
+  <!-- PRODUCTS -->
   <section class="products" id="products">
-    <div class="section-head reveal">
-      <div>
-        <p class="eyebrow">THIS WEEK</p>
-        <h2>이번 주, 많이 찾는 것</h2>
-      </div>
-      <p class="section-head__note">가격은 매장 상황에 따라 달라질 수 있습니다.</p>
+    <div class="products__head reveal">
+      <h2 class="display display--work">ALL PRODUCTS<sup>08</sup></h2>
+      <p class="products__note">가격은 매장 상황에 따라<br>달라질 수 있습니다</p>
     </div>
 
     <div class="chips reveal" role="group" aria-label="상품 분류">
-      <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
-      <button class="chip" type="button" data-filter="s" aria-pressed="false">27형 이하</button>
-      <button class="chip" type="button" data-filter="l" aria-pressed="false">32형 이상</button>
-      <button class="chip" type="button" data-filter="p" aria-pressed="false">키보드 · 주변기기</button>
+      <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">전체 <sup>(08)</sup></button>
+      <button class="chip" type="button" data-filter="s" aria-pressed="false">27형 이하 <sup>(04)</sup></button>
+      <button class="chip" type="button" data-filter="l" aria-pressed="false">32형 이상 <sup>(03)</sup></button>
+      <button class="chip" type="button" data-filter="p" aria-pressed="false">키보드·주변기기 <sup>(01)</sup></button>
     </div>
 
     <div class="grid" data-grid>
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1796873400" data-cat="s" style="--d:.02s">
-        <div class="card__media"><img src="assets/img/prod-p27u.webp" alt="Newsync P27U IPS 4K HDR 멀티스탠드" width="591" height="556"></div>
+        <div class="card__media"><img src="assets/img/prod-p27u.webp" alt="Newsync P27U IPS 4K HDR 멀티스탠드" width="591" height="556"><span class="chip-label">Newsync P27U</span></div>
         <p class="card__name">Newsync P27U IPS 4K HDR 멀티스탠드</p>
         <p class="card__spec">27형 · 4K UHD · 60Hz</p>
         <p class="price">209,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1792741895" data-cat="l" style="--d:.04s">
-        <div class="card__media"><img src="assets/img/prod-u49.webp" alt="Newsync U49DQ5K 커브드 리얼240 게이밍 HDR" width="587" height="474"></div>
+        <div class="card__media"><img src="assets/img/prod-u49.webp" alt="Newsync U49DQ5K 커브드 리얼240 게이밍 HDR" width="587" height="474"><span class="chip-label">U49DQ5K</span></div>
         <p class="card__name">Newsync U49DQ5K 커브드 240</p>
         <p class="card__spec">49형 · DQHD · 240Hz</p>
         <p class="price">849,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1796186541" data-cat="l" style="--d:.06s">
-        <div class="card__media"><img src="assets/img/prod-g3228.webp" alt="Newsync 3228F 패스트 280 FPS 화이트" width="562" height="531"></div>
+        <div class="card__media"><img src="assets/img/prod-g3228.webp" alt="Newsync 3228F 패스트 280 FPS 화이트" width="562" height="531"><span class="chip-label">3228F 화이트</span></div>
         <p class="card__name">Newsync 3228F 패스트 280 FPS</p>
         <p class="card__spec">32형 · FHD · 280Hz</p>
         <p class="price">309,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1796186438" data-cat="s" style="--d:.08s">
-        <div class="card__media"><img src="assets/img/prod-b220.webp" alt="Newsync B220F 리얼120 베젤리스 HDR" width="504" height="531"></div>
+        <div class="card__media"><img src="assets/img/prod-b220.webp" alt="Newsync B220F 리얼120 베젤리스 HDR" width="504" height="531"><span class="chip-label">Newsync B220F</span></div>
         <p class="card__name">Newsync B220F 리얼120 베젤리스</p>
         <p class="card__spec">22형 · FHD · 120Hz</p>
         <p class="price">81,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1791964679" data-cat="l" style="--d:.02s">
-        <div class="card__media"><img src="assets/img/prod-g3224.webp" alt="Newsync 3224F 패스트 240 FPS" width="548" height="466"></div>
+        <div class="card__media"><img src="assets/img/prod-g3224.webp" alt="Newsync 3224F 패스트 240 FPS" width="548" height="466"><span class="chip-label">3224F · 240Hz</span></div>
         <p class="card__name">Newsync 3224F 패스트 240 FPS</p>
         <p class="card__spec">32형 · FHD · 240Hz</p>
         <p class="price">219,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1791964424" data-cat="s" style="--d:.04s">
-        <div class="card__media"><img src="assets/img/prod-u270.webp" alt="Newsync U270Q120 어드밴스 IPS HDR" width="529" height="555"></div>
+        <div class="card__media"><img src="assets/img/prod-u270.webp" alt="Newsync U270Q120 어드밴스 IPS HDR" width="529" height="555"><span class="chip-label">U270Q120</span></div>
         <p class="card__name">Newsync U270Q120 어드밴스 IPS</p>
         <p class="card__spec">27형 · QHD · 120Hz</p>
         <p class="price">145,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1790641651" data-cat="s" style="--d:.06s">
-        <div class="card__media"><img src="assets/img/prod-x27q.webp" alt="Newsync X27Q120 IPS 레이저 HDR" width="886" height="974"></div>
+        <div class="card__media"><img src="assets/img/prod-x27q.webp" alt="Newsync X27Q120 IPS 레이저 HDR" width="886" height="974"><span class="chip-label">X27Q120</span></div>
         <p class="card__name">Newsync X27Q120 IPS 레이저 HDR</p>
         <p class="card__spec">27형 · QHD · 120Hz</p>
         <p class="price">145,000<span>원</span></p>
       </a>
-
       <a class="card reveal" href="https://www.bitm.co.kr/shop/item.php?it_id=1769477536" data-cat="p" style="--d:.08s">
-        <div class="card__media"><img src="assets/img/prod-kb.webp" alt="Newsync BITK-WT10 키보드 마우스 세트" width="977" height="535"></div>
+        <div class="card__media"><img src="assets/img/prod-kb.webp" alt="Newsync BITK-WT10 키보드 마우스 세트" width="977" height="535"><span class="chip-label">BITK-WT10</span></div>
         <p class="card__name">Newsync BITK-WT10 세트</p>
         <p class="card__spec">키보드 + 마우스 · 유선</p>
         <p class="price">18,400<span>원</span></p>
@@ -275,6 +186,53 @@
     </div>
   </section>
 
+  <!-- SUPPORT -->
+  <section class="support" id="support">
+    <span class="support__bg" aria-hidden="true">SUPPORT</span>
+    <div class="support__head reveal">
+      <h2>판매보다<br>고객지원이 먼저입니다.</h2>
+      <div class="support__cols">
+        <p><b>■</b> 무상보증은 구매 후 1년, 고객지원센터는 평일 10:00–18:00입니다.</p>
+        <p><b>■</b> A/S는 CJ대한통운 택배로 진행합니다. 보내기 전 전화 상담부터 시작하세요.</p>
+      </div>
+    </div>
+
+    <div class="sup-grid">
+      <a class="sup-card reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=3">
+        <h3>모니터 불량화소 기준</h3>
+        <p class="sup-card__no">( 1 – 4 )</p>
+        <p class="sup-card__body">무결점은 브라이트 1개·다크 3개 이상, 일반은 브라이트 3개·다크 5개 이상부터 교체합니다. 구매 15일 이내는 새제품, 16–30일은 무결점 패널로 교환합니다.</p>
+        <span class="sup-card__link">자세히 보기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="sup-card reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=4" style="--d:.06s">
+        <h3>모니터 A/S 안내</h3>
+        <p class="sup-card__no">( 2 – 4 )</p>
+        <p class="sup-card__body">무상보증은 구매 후 1년입니다. 정상 사용 중 발생한 고장은 무상으로 처리하며, 무상기간 내 택배 입고·출고 비용도 당사에서 부담합니다.</p>
+        <span class="sup-card__link">자세히 보기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="sup-card reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=6" style="--d:.12s">
+        <h3>불량시 택배 입고방법</h3>
+        <p class="sup-card__no">( 3 – 4 )</p>
+        <p class="sup-card__body">고객센터 상담 후 CJ대한통운 착불로 보내세요. 증상을 적은 메모를 동봉하고, 스탠드는 분리한 뒤 본품·케이블·전원어댑터만 보내면 됩니다.</p>
+        <span class="sup-card__link">자세히 보기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="sup-card reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=7" style="--d:.18s">
+        <h3>등외품 모니터 안내 (AS 포함)</h3>
+        <p class="sup-card__no">( 4 – 4 )</p>
+        <p class="sup-card__body">등외품은 패널 품질 이슈로는 A/S가 불가합니다. 다만 화면이 켜지지 않거나 라인이 생기는 등 패널 불량은 구매 후 1년간 무상 처리됩니다.</p>
+        <span class="sup-card__link">자세히 보기 <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+
+    <div class="support__more reveal">
+      <a class="link-line" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule">규정 및 절차 전체 보기</a>
+      <a class="link-line" href="https://www.bitm.co.kr/bbs/board.php?bo_table=faq">FAQ</a>
+      <a class="link-line" href="https://www.bitm.co.kr/bbs/board.php?bo_table=bitdata">자료실</a>
+      <a class="link-line" href="https://www.bitm.co.kr/bbs/board.php?bo_table=qna">질문과 답변</a>
+    </div>
+  </section>
+
+  <!-- STORE -->
   <section class="store" id="store">
     <div class="store__inner">
       <div class="store__lead reveal">
@@ -282,95 +240,42 @@
         <h2>직접 보고, 직접 켜보고,<br>고릅니다.</h2>
         <p class="store__body">화면은 사진으로 다 알 수 없습니다. 용산 매장에서 직접 비교해 보세요. 방문 전 전화로 재고를 확인하시면 빠릅니다.</p>
       </div>
-
-      <div class="store__side reveal" style="--d:.1s">
-        <dl>
-          <div>
-            <dt>주소</dt>
-            <dd>서울 용산구 청파로 20길 9<br>용산아이피아 지하 1층 72–77</dd>
-          </div>
-          <div>
-            <dt>전화</dt>
-            <dd><a href="tel:0232721478">02-3272-1478</a></dd>
-          </div>
-          <div>
-            <dt>안내</dt>
-            <dd>방문 전 재고와 가격을 확인해 주세요.</dd>
-          </div>
-        </dl>
-        <a class="btn-line" href="tel:0232721478">전화 문의</a>
+      <div class="store__boxes reveal" style="--d:.08s">
+        <div class="store__box"><dt>주소</dt><dd>서울 용산구 청파로 20길 9<br>용산아이피아 지하 1층 72–77</dd></div>
+        <div class="store__box"><dt>전화</dt><dd><a href="tel:0232721478">02-3272-1478</a></dd></div>
+        <div class="store__box"><dt>안내</dt><dd>방문 전 재고와 가격을 확인해 주세요.</dd></div>
       </div>
     </div>
-  </section>
-
-  <section class="journal" id="journal">
-    <div class="section-head reveal">
-      <div>
-        <p class="eyebrow">NOTICE</p>
-        <h2>규정 및 절차</h2>
-      </div>
-      <a class="link-underline small" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule">자주 묻는 질문 전원 보기</a>
-    </div>
-
-    <div class="journal__list">
-      <a class="journal__row reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=3">
-        <time datetime="2025-06-16">2025.06.16</time>
-        <span class="journal__title">(주)비트엠 모니터 불량화소 기준</span>
-        <span class="journal__arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="journal__row reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=4">
-        <time datetime="2025-03-30">2025.03.30</time>
-        <span class="journal__title">(주)비트엠 모니터 A/S 안내</span>
-        <span class="journal__arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="journal__row reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=6">
-        <time datetime="2025-01-29">2025.01.29</time>
-        <span class="journal__title">모니터 불량시 택배 입고방법</span>
-        <span class="journal__arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="journal__row reveal" href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule&wr_id=7">
-        <time datetime="2025-05-04">2025.05.04</time>
-        <span class="journal__title">등외품 모니터 안내 (AS 포함)</span>
-        <span class="journal__arrow" aria-hidden="true">→</span>
-      </a>
-    </div>
+    <span class="store__word" aria-hidden="true">YONGSAN</span>
   </section>
 
 </main>
 
 <footer class="foot">
-  <div class="foot__inner">
-    <div class="foot__brand">
-      <p class="brand__word">BITM</p>
-      <p class="foot__line">모니터와 책상의 도구.<br>용산 매장에서 직접 보고 고릅니다.</p>
-    </div>
+  <div class="foot__top">
+    <p class="foot__cta-text">직접 보고, 고릅니다.</p>
+    <a class="foot__btn" href="tel:0232721478">전화 문의 02-3272-1478 <span aria-hidden="true">→</span></a>
+  </div>
 
-    <div class="foot__cols">
-      <div>
-        <p class="foot__label">고객센터</p>
-        <p>02-3272-1478<br>방문 전 재고 확인</p>
-      </div>
-      <div>
-        <p class="foot__label">매장</p>
-        <p>서울 용산구 청파로 20길 9<br>용산아이피아 지하 1층 72–77</p>
-      </div>
-      <div>
-        <p class="foot__label">약관</p>
-        <p><a href="#">이용약관</a><br><a href="#">개인정보처리방침</a></p>
-      </div>
+  <div class="foot__cols">
+    <div>
+      <p class="foot__label">고객지원</p>
+      <p><a href="https://www.bitm.co.kr/bbs/board.php?bo_table=rule">규정 및 절차</a><br><a href="https://www.bitm.co.kr/bbs/board.php?bo_table=faq">FAQ</a><br><a href="https://www.bitm.co.kr/bbs/board.php?bo_table=bitdata">자료실</a><br><a href="https://www.bitm.co.kr/bbs/board.php?bo_table=qna">질문과 답변</a></p>
+    </div>
+    <div>
+      <p class="foot__label">매장</p>
+      <p>서울 용산구 청파로 20길 9<br>용산아이피아 지하 1층 72–77<br><a href="tel:0232721478">02-3272-1478</a></p>
+    </div>
+    <div>
+      <p class="foot__label">약관</p>
+      <p><a href="#">이용약관</a><br><a href="#">개인정보처리방침</a></p>
     </div>
   </div>
 
-  <div class="foot__bottom">
-    <p>(주)비트엠 · 대표 박근택 · 사업자등록번호 106-86-44085 · 통신판매업 제 용산 06776호</p>
-    <p>© BITM. All rights reserved.</p>
-  </div>
+  <p class="foot__legal">(주)비트엠 · 대표 박근택 · 사업자등록번호 106-86-44085 · 통신판매업 제 용산 06776호 · © 2026 BITM. All rights reserved.</p>
+  <p class="foot__mark" aria-hidden="true">BITM</p>
 </footer>
 
 <script src="app.js" defer></script>
 </body>
 </html>
-
-
-
-
